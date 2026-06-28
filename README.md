@@ -23,6 +23,7 @@
 |---|---|---|
 | [BankIQ — Banking Intelligence Platform](https://github.com/harshalwaghe91/banking-intelligence-platform) · [Live app](https://banking-intelligence-platform.vercel.app) | End-to-end churn prediction, risk scoring, explainable AI, customer segmentation, batch inference, recommendations, and downloadable reports | React, FastAPI, scikit-learn, SHAP, SQLite, Vercel, Render |
 | [AI Vision Assistant Pro](https://github.com/harshalwaghe91/AI-Vision-Assistant-Pro) | Real-time object detection and tracking, crowd analytics, persistent detection history, and CSV/Excel/PDF reporting | Python, YOLO, OpenCV, Streamlit, Plotly, SQLite, Docker |
+| [Aeris Twin](https://github.com/harshalwaghe91/aeris-twin) | Uncertainty-aware AQI prediction, causal policy simulation, counterfactual clean-air planning, pollution-source attribution, forecasting, and a zone-level urban digital twin | React, TypeScript, FastAPI, scikit-learn, XGBoost, Recharts, Leaflet |
 | [OutbreakAI](https://github.com/harshalwaghe91/disease-outbreak-ai) · [Live app](https://disease-outbreak-ai.vercel.app) | Disease-risk classification, explainable predictions, healthcare analytics, preventive guidance, and a full-stack deployment | Python, Random Forest, React, JavaScript, CSS |
 
 ## Technical toolkit
